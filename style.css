@@ -1,0 +1,164 @@
+/* Fonte moderna */
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Ribeye&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Corpo */
+body{
+    font-family:'Inter',sans-serif;
+    background:linear-gradient(135deg,#c0bcf8,#b483fc);
+    padding:40px 20px;
+    color:#1f2937;
+}
+
+/* Container */
+header, section{
+    max-width:1100px;
+    margin:auto;
+}
+
+/* Header */
+header{
+    background:white;
+    padding:35px;
+    border-radius:14px;
+    text-align:center;
+    margin-bottom:40px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+
+header h3{
+    font-size:34px;
+    font-weight:700;
+    color:#4c1d95;
+    letter-spacing:1px;
+
+}
+
+/* Seções */
+section{
+    background:white;
+    padding:35px;
+    border-radius:14px;
+    margin-bottom:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Introdução */
+#introducao h2{
+    font-weight:400;
+    line-height:1.8;
+    font-size:18px;
+
+}
+
+#introducao h3{
+    background:#fee2e2;
+    padding:15px;
+    background:#ede9fe;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+/* Grid inteligente */
+#funcionamento{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px 35px;
+    align-items:start;
+}
+
+/* Texto */
+#funcionamento h2{
+    font-size:17px;
+    line-height:1.7;
+    color:#374151;
+
+}
+
+/* Faz cada imagem “grudar” no texto acima */
+#funcionamento h2 + img{
+    margin-top:-10px;
+}
+
+/* Imagens */
+img{
+    width:100%;
+    max-width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.18);
+    transition:all 0.3s ease;
+}
+
+/* Hover mais suave */
+img:hover{
+    transform:scale(1.03);
+}
+
+/* Destaques */
+#funcionamento h3{
+    grid-column:span 2;
+    background:#ede9fe;
+    padding:18px;
+
+    border-radius:8px;
+    font-size:15px;
+}
+
+/* Último aviso */
+#funcionamento h3:last-of-type{
+    background:#ffe4e6;
+    background:#ede9fe;
+}
+
+/* Vídeo */
+video{
+    grid-column:span 2;
+    width:100%;
+    max-width:700px;
+    margin:10px auto;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+
+/* Responsivo */
+@media (max-width: 768px){
+    #funcionamento{
+        grid-template-columns:1fr;
+    }
+
+    video{
+        grid-column:span 1;
+    }
+
+    #funcionamento h3{
+        grid-column:span 1;
+    }
+}
+
+#instrucoes{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+   
+}
+
+#controle{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+#botoes{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
